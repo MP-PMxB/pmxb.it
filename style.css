@@ -301,3 +301,6 @@ footer .pmxb{font-size:1.05em}
 .hltl p{font-size:1.08rem;margin:0}
 .hltl p b{color:var(--ink);font-weight:600}
 @media(max-width:900px){.hltl{grid-template-columns:1fr;gap:20px}}
+
+.portrait{margin:36px 0 0;max-width:340px}.portrait img{display:block;width:100%;height:auto;border-radius:4px}
+@media(max-width:960px){.portrait{max-width:300px}}
