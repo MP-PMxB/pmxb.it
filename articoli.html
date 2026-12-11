@@ -64,6 +64,14 @@
    Finché l'elenco è vuoto la pagina mostra "Sezione in compilazione".
    ============================================================ */
 const ARTICOLI = [
+  {
+    titolo: "Marco Picinelli, PMxB: BIM e Project Management, un approccio integrato",
+    data: "2026-12-10",
+    estratto: "L'intervista su BIMportale: come BIM e project management lavorano insieme nei progetti di costruzione.",
+    url: "https://www.bimportale.com/marco-picinelli-pmxb-bim-e-project-management-un-approccio-integrato/",
+    esterno: true,
+    fonte: "BIMportale"
+  },
   /* esempio:
   {
     titolo: "Perché il BIM in cantiere è un'opportunità e non un costo",
@@ -92,7 +100,7 @@ if (!ARTICOLI.length) {
     el.className = "art-card";
     el.href = a.url;
     if (a.esterno) { el.target = "_blank"; el.rel = "noopener"; }
-    el.innerHTML = '<div class="body"><time datetime="' + a.data + '">' + fmt(a.data) + '</time><h3></h3><p></p><span class="more">' + (a.esterno ? "Leggi su LinkedIn →" : "Leggi l'articolo →") + '</span></div>';
+    el.innerHTML = '<div class="body"><time datetime="' + a.data + '">' + fmt(a.data) + '</time><h3></h3><p></p><span class="more">' + (a.esterno ? "Leggi su " + (a.fonte || "LinkedIn") + " →" : "Leggi l'articolo →") + '</span></div>';
     el.querySelector("h3").textContent = a.titolo;
     el.querySelector("p").textContent = a.estratto || "";
     lista.appendChild(el);
